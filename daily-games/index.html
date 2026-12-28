@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en-AU" data-design="skies">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Daily games</title>
+<meta name="description" content="My daily puzzle games in one place, with a countdown to each one’s next puzzle.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffb48c">
+<meta name="apple-mobile-web-app-title" content="Daily games">
+<link rel="icon" href="icons/home.png">
+<link rel="apple-touch-icon" href="icons/home.png">
+<link rel="stylesheet" href="home.css">
+</head>
+<body>
+<a class="skip" href="#view">Skip to games</a>
+<div id="view" tabindex="-1"><noscript><p>Turn on JavaScript to see your games and their countdowns.</p></noscript></div>
+<p id="blocked" hidden>This browser is blocking saving, so changes last only until you close the page.</p>
+<dialog id="panel" aria-labelledby="panel-title">
+  <div class="sheet">
+    <div class="top"><button class="sq" id="panel-back" aria-label="Back" hidden><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg></button><h2 id="panel-title" tabindex="-1">Games</h2><button class="sq" id="panel-close" aria-label="Close"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+    <fieldset class="seg" id="tabs"><legend class="vh">Show</legend><label><input type="radio" name="page" value="mine"><span>Your games</span></label><label><input type="radio" name="page" value="add"><span>Add games</span></label></fieldset>
+    <div class="scroll" id="panel-body"></div>
+    <div id="toast" inert><span id="toast-text"></span><button id="toast-undo">Undo</button></div>
+  </div>
+  <p class="vh" role="status" id="status"></p>
+</dialog>
+<script src="core.js"></script>
+<script src="home.js"></script>
+</body>
+</html>
